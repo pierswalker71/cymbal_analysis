@@ -32,4 +32,19 @@ Consider whether the measurable differences correspond to the subjective termino
 
 The tool uses digital signal processing techniques including Fast Fourier Transforms (FFT), spectral analysis and pitch estimation, alongside K-means clustering.
 
+## Licence
 
+### Source code
+
+The source code is released under the [MIT Licence](LICENSE).
+
+### Audio recordings
+
+All cymbal recordings were made by the author and are licensed under
+the [Creative Commons Attribution-NonCommercial 4.0 International
+Licence](https://creativecommons.org/licenses/by-nc/4.0/).
+
+The recordings may be shared and adapted for non-commercial purposes,
+provided appropriate attribution is given.
+
+Copyright (c) 2026 Piers Walker.
